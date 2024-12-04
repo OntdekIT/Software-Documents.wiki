@@ -1,4 +1,18 @@
-### Vereisten
+# Introductie
+Om je op weg te helpen met het opzetten van het project staan hier de stappen beschreven die je moet volgen.
+
+## Inhoudsopgave
+1. Over het project
+1. Vereisten software
+1. Installatie backend en frontend
+1. Installatie database
+1. Dependencies configureren
+
+## Over het project
+Ontdekstation organiseert samen met Bibliotheek Midden-Brabant workshops voor jong en oud die hun talenten kunnen ontdekken op het gebied van wetenschap en techniek. Er is een project opgezet om de temperatuur en luchtkwaliteit te meten. Er worden workshops gegeven voor het maken van een meetstation. Een meetstation verzamelt data en verstuurt die naar 'Meet je Stad'. Deze web applicatie haalt de data weer op van de API van Meet je Stad. De gegevens worden overzichtelijk weergegeven op de home pagina van de MB-Ontdekt applicatie.
+
+
+### Vereisten software
 1. **Git:** Download een Git client (bijvoorbeeld GitKraken, Github Desktop)
 1. **Java JDK:** Download [Java JDK 21](https://www.oracle.com/java/technologies/downloads/#java21?er=221886)
 1. **Node.js:** Download [Node.js](https://nodejs.org/en)
@@ -6,24 +20,19 @@
 
 ### Project downloaden
 **Met terminal**
-1. **Backend** `git clone https://github.com/OntdekIT/Software-BackEnd.git`
-1. **Frontend** `git clone https://github.com/OntdekIT/Software-FrontEnd.git`
+1. **Backend** 
+``` 
+git clone https://github.com/OntdekIT/Software-BackEnd.git
+cd Software-Backend
+```
+2. **Frontend** 
+```
+git clone https://github.com/OntdekIT/Software-FrontEnd.git
+cd Software-Frontend
+```
 
-**Met git-kraken**
+**Met git-client**
 
-![afbeelding](https://github.com/user-attachments/assets/7bd481b0-0cb0-40c4-9144-baf0d8ab5310)
+Je kunt ook de link kopiëren en in de git-client de optie 'clone repository' kiezen
+
 ![afbeelding](https://github.com/user-attachments/assets/f7e5c0f9-a224-4d08-9ab8-4352b6cfcf93)
-
-### Database installeren
-1. Download [MariaDB ](https://mariadb.org/download/?m=tripleit&t=mariadb&p=mariadb&r=11.6.2&os=windows&cpu=x86_64&pkg=msi&mirror=bouwhuis)
-1. Download [DBeaver](https://dbeaver.io/download/)
-1. Volg de installatie instructies
-* In DBeaver, klik op 'create new connection' 
-
-![afbeelding](https://github.com/user-attachments/assets/bb2d0fee-ca80-4a84-9e60-50df48d9b887)
-* Kies optie voor MariaDB 
-
-![afbeelding](https://github.com/user-attachments/assets/de38a679-9c38-4dd3-a6d7-940ad6d0b86c)
-* Vul bij installatie de opgegeven gebruikersnaam en wachtwoord in 
-
-![afbeelding](https://github.com/user-attachments/assets/43c358e2-c6ed-4f98-b25e-6b35d0a14f81)
