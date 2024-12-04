@@ -36,3 +36,6 @@ cd Software-Frontend
 Je kunt ook de link kopiëren en in de git-client de optie 'clone repository' kiezen
 
 ![afbeelding](https://github.com/user-attachments/assets/f7e5c0f9-a224-4d08-9ab8-4352b6cfcf93)
+
+### Database installatie
+Volg de stappen op deze [pagina](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
