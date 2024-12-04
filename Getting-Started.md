@@ -27,5 +27,3 @@
 * Vul bij installatie de opgegeven gebruikersnaam en wachtwoord in 
 
 ![afbeelding](https://github.com/user-attachments/assets/43c358e2-c6ed-4f98-b25e-6b35d0a14f81)
-
-1. Maak een nieuwe database aan
