@@ -4,7 +4,7 @@ Om je op weg te helpen met het opzetten van het project staan hier de stappen be
 ## Inhoudsopgave
 1. Over het project
 1. Vereisten software
-1. Installatie backend en frontend
+1. Clone backend en frontend
 1. Installatie database
 1. Dependencies configureren
 
@@ -18,7 +18,7 @@ Ontdekstation organiseert samen met Bibliotheek Midden-Brabant workshops voor jo
 1. **Node.js:** Download [Node.js](https://nodejs.org/en)
 1. **Docker:** Download [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
-### Project downloaden
+### Clone backend en frontend
 **Met terminal**
 1. **Backend** 
 ``` 
@@ -39,3 +39,7 @@ Je kunt ook de link kopiëren en in de git-client de optie 'clone repository' ki
 
 ### Database installatie
 Volg de stappen op deze [pagina](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
+
+### Dependencies configureren
+Typ het commando `mvn clean install` voor de backend
+Typ het commando `npm install` voor de frontend
