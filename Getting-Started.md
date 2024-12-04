@@ -41,5 +41,6 @@ Je kunt ook de link kopiëren en in de git-client de optie 'clone repository' ki
 Volg de stappen op deze [pagina](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
 
 ### Dependencies configureren
-Typ het commando `mvn clean install` voor de backend
-Typ het commando `npm install` voor de frontend
+Backend: `mvn clean install`
+
+Frontend: `npm install`
