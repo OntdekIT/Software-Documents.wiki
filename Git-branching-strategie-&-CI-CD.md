@@ -1,4 +1,4 @@
-# Git Branching strategy & richtlijnen
+# Git Branching strategie & richtlijnen
 
 ## Strategie
 
@@ -43,3 +43,4 @@ Het mergen zelf zal niet handmatig gaan, maar juist verlopen via pull requests. 
 
 
 # CI/CD
+
