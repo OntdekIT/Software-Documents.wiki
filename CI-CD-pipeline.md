@@ -36,6 +36,8 @@ De volgende triggers dienen in de CI/CD pipeline te worden gebruikt:
 
 # Frontend
 
+## Jobs
+
 ### 1. Build and test
 
 1. build - compileert het project
