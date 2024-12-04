@@ -1,1 +1,22 @@
-### De gebruikte architectuur van de applicatie
+# Frontend
+
+## Gebruikte technologieën
+
+* Vite 5
+* React v18
+* Sass
+* Bootstrap v5.3
+* React Router
+* React Bootstrap
+* React Leaflet
+* React Hook Form
+* Recharts
+
+
+## Structuur
+
+
+## Routing
+
+
+## Communicatie met de backend
