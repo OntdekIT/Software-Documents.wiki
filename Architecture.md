@@ -27,7 +27,7 @@
 * Hooks
   * De hooks/ map bevat aangepaste React-hooks die logica encapsuleren en herbruikbaar maken in de applicatie. In dit geval bevat het bestand een hook genaamd useAuth, die helpt om eenvoudig toegang te krijgen tot de authenticatiecontext.
 * Loaders
-  * 
+  * De loaders/ map bevat bestanden die specifieke gegevens of logica laden voordat bepaalde componenten of routes worden weergegeven. Deze bestanden worden vaak gebruikt om ervoor te zorgen dat benodigde data beschikbaar is voordat een pagina wordt gerenderd.
 * Pages
 * Utils
 
