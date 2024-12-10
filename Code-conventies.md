@@ -50,9 +50,9 @@ int Total = 10 + 20
 * Gebruik betekenisvolle foutmeldingen
 
 ### Naam conventies
-Packages: altijd kleine letters
-Classes/Interfaces: altijd zelfstandige naamwoorden
-Boolean: gebruik voorvoegsels zoals 'is', 'has' of 'can' (`isValid`, `hasAccess`)
+* Packages: altijd kleine letters
+* Classes/Interfaces: altijd zelfstandige naamwoorden
+* Boolean: gebruik voorvoegsels zoals 'is', 'has' of 'can' (`isValid`, `hasAccess`)
 
 ### DTO's
 Er wordt onderscheid gemaakt in 2 soorten DTO's
