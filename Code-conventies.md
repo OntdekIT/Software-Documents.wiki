@@ -53,6 +53,7 @@ int Total = 10 + 20
 * Packages: altijd kleine letters
 * Classes/Interfaces: altijd zelfstandige naamwoorden
 * Boolean: gebruik voorvoegsels zoals 'is', 'has' of 'can' (`isValid`, `hasAccess`)
+* Vermijd afkortingen tenzij algemeen bekend (zoals id, URL)
 
 ### DTO's
 Er wordt onderscheid gemaakt in 2 soorten DTO's
@@ -66,3 +67,28 @@ public ResponseEntity<GetUserResponse> getAllUsers(@RequestParam GetUserRequest)
     // logic here
 }
 ```
+
+# Javascript (frontend)
+
+### Naam conventies
+* Goed: `userEmail`, `isLoggedIn`
+* Slecht: `x`, `temp`
+
+* Gebruik **camelCase** voor variabelen, objecteigenschappen en methodes.
+* Voorbeeld:
+```Javascript
+const userName = "John";
+```
+
+### Methodes
+Gebruik werkwoorden om acties te beschrijven
+* Goed: `handleSubmit`, `fetchData`
+* Slecht: `doThing`, `tempFunc`
+* Houdt methodes klein, splits indien nodig grotere methodes op in kleinere methodes
+
+### Comments
+* Gebruik comments spaarzaam en alleen als de code niet vanzelfsprekend is
+* Schrijf comments in het Engels
+
+### Error handling
+* Gebruik `try... catch` bij asynchrone operaties om fouten te voorkomen
