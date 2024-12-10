@@ -56,6 +56,3 @@ De volgende triggers dienen in de CI/CD pipeline te worden gebruikt:
 * Pull requests naar `main`: Voert enkel de job `build and test` uit.
 * Commits naar `s3nj24_dev`: Voert de jobs `build and test` en `release` uit.
 * Pull requests naar `s3nj24_dev`: Voert de jobs `build and test` uit.
-
-
-![cocker](https://github.com/user-attachments/assets/b3963cdf-5ca0-4a4a-be1e-65b306bca121)
