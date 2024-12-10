@@ -20,3 +20,12 @@
 
 
 ## Communicatie met de backend
+
+
+
+# Backend
+
+## Gebruikte technologieën
+
+
+## Structuur
