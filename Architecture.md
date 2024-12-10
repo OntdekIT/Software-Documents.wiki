@@ -15,9 +15,16 @@
 
 ## Structuur
 ### Bestandsindeling
-** Assets
+* Assets
+  * Hier staan bestanden voor de lettertype
 * Components
-* 
+  *
+* Context
+* Domain
+* Hooks
+* Leaders
+* Pages
+* Utils
 
 ## Routing
 
