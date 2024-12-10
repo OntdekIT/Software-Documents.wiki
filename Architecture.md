@@ -14,7 +14,10 @@
 
 
 ## Structuur
-
+### Bestandsindeling
+** Assets
+* Components
+* 
 
 ## Routing
 
