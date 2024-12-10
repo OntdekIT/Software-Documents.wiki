@@ -18,11 +18,16 @@
 * Assets
   * Hier staan bestanden voor de lettertype
 * Components
-  *
+  * Deze map bevat herbruikbare React-componenten.
+    * Voorbeelden: knoppen, formulieren, navigatiemenu's.
 * Context
+  * De context/ map bevat bestanden die gebruik maken van de React Context API. Deze bestanden zorgen voor het beheren van globale state of functionaliteiten die door de hele applicatie nodig zijn.
 * Domain
+  * Domain bevat een bestand user-role.jsx, Dit bestand definieert een object met verschillende gebruikersrollen die in de applicatie worden gebruikt.
 * Hooks
-* Leaders
+  * De hooks/ map bevat aangepaste React-hooks die logica encapsuleren en herbruikbaar maken in de applicatie. In dit geval bevat het bestand een hook genaamd useAuth, die helpt om eenvoudig toegang te krijgen tot de authenticatiecontext.
+* Loaders
+  * 
 * Pages
 * Utils
 
