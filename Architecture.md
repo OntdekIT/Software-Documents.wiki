@@ -84,3 +84,4 @@ backendApi.get("/stations")
 
 
 ## Structuur
+Hieronder wordt de structuur van je backend-project uitgelegd
