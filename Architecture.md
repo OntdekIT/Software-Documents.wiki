@@ -47,7 +47,28 @@ backend-api.jsx : Het bestand backend-api.jsx configureert een herbruikbare Axio
 Voorbeeld: In het .env-bestand staat de URL van de backend:env: VITE_BACKEND_API_URL=http://localhost:8082/api.
 
 Deze waarde wordt in de frontendcode gebruikt via import.meta.env.VITE_BACKEND_API_URL. Hiermee wordt de basis-URL van de backend ingesteld.
+   *  Gebruik van Axios voor API-verzoeken
+De frontend maakt gebruik van Axios, een populaire HTTP-client, om API-verzoeken naar de backend te sturen. Axios wordt geconfigureerd met de basis-URL en headers.
 
+Configuratie:
+
+javascript
+``
+import axios from "axios";
+
+const { VITE_BACKEND_API_URL } = import.meta.env;
+
+export const backendApi = axios.create({
+    baseURL: VITE_BACKEND_API_URL,
+    headers: { 'Content-Type': 'application/JSON' }
+});
+``
+Hierdoor kunnen API-verzoeken eenvoudig worden gedaan met korte en overzichtelijke code:
+``
+backendApi.get("/stations")
+    .then(response => console.log(response.data))
+    .catch(error => console.error(error));
+``
 
 # Backend
 
