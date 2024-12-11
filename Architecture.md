@@ -35,7 +35,12 @@
 backend-api.jsx : Het bestand backend-api.jsx configureert een herbruikbare Axios-instantie om API-aanroepen naar de backend te vereenvoudigen.
 
 ## Routing
-
+* De routing in deze applicatie wordt beheerd door React Router. Het maakt het mogelijk om verschillende pagina's en componenten weer te geven op basis van de URL van de applicatie. Dit wordt bereikt door een router-configuratie die routes, paden en bijbehorende componenten definieert.
+* Belangrijke Kenmerken van de Routing
+  * createBrowserRouter: De applicatie gebruikt createBrowserRouter om een router te configureren die geschikt is
+  * Hoofdroute (Root): Het hoofdelement is Root, dat fungeert als de basis van de applicatie.
+  * Nestelen van Routes: Routes kunnen genest zijn (bijv. /auth, /my/stations)
+  * Routes en bijbehorende componenten: elke route wijst naar een specifieke pagina of component, zoals Home, About, of Login.
 
 ## Communicatie met de backend
 
