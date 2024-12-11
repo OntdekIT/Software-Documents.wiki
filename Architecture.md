@@ -74,5 +74,13 @@ backendApi.get("/stations")
 
 ## Gebruikte technologieën
 
+* Java
+* Springboot
+* Maven
+* SQL
+* Lombok
+* JUnit
+* Mockito
+
 
 ## Structuur
