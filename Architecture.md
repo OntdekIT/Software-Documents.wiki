@@ -29,7 +29,10 @@
 * Loaders
   * De loaders/ map bevat bestanden die specifieke gegevens of logica laden voordat bepaalde componenten of routes worden weergegeven. Deze bestanden worden vaak gebruikt om ervoor te zorgen dat benodigde data beschikbaar is voordat een pagina wordt gerenderd.
 * Pages
+  * De pages/ map bevat alle belangrijke pagina’s van de applicatie, georganiseerd in submappen en individuele bestanden. Dit maakt het eenvoudig om routes en functionaliteiten te structureren en overzichtelijk te houden.
 * Utils
+  * De utils/ map bevat helperfuncties en utility-logica die in de applicatie worden gebruikt. Deze bestanden zijn bedoeld om herbruikbare code te centraliseren, zodat duplicatie wordt voorkomen en de leesbaarheid van de code verbeterd wordt.
+backend-api.jsx : Het bestand backend-api.jsx configureert een herbruikbare Axios-instantie om API-aanroepen naar de backend te vereenvoudigen.
 
 ## Routing
 
