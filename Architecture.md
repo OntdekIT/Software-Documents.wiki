@@ -85,3 +85,8 @@ backendApi.get("/stations")
 
 ## Structuur
 Hieronder wordt de structuur van je backend-project uitgelegd
+### Bestandsindeling
+* Config: de map config bevat alle configuratieklassen van het project. Deze klassen zijn verantwoordelijk voor het beheren van de algemene instellingen, zoals beveiliging, CORS, JWT-verwerking en de configuratie van applicatiecomponenten.
+* Exception: de map exception in het backend-project bevat alle klassen die gerelateerd zijn aan het omgaan met fouten en uitzonderingen.
+* Features: De features map bevat de kernfunctionaliteiten van de backend, waarbij elke submap een specifiek domein of een specifieke functionaliteit vertegenwoordigt. Dit maakt de applicatie modulair en overzichtelijk.
+Elke feature heeft een eigen map waarin de volledige component wordt beheerd. Binnen deze map bevindt zich een submap genaamd 'endpoint', waarin zowel de controller als de DTO's worden opgeslagen.
