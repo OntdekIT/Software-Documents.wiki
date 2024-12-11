@@ -52,8 +52,8 @@ De frontend maakt gebruik van Axios, een populaire HTTP-client, om API-verzoeken
 
 Configuratie:
 
-javascript
-``
+
+``javascript
 import axios from "axios";
 
 const { VITE_BACKEND_API_URL } = import.meta.env;
@@ -62,13 +62,13 @@ export const backendApi = axios.create({
     baseURL: VITE_BACKEND_API_URL,
     headers: { 'Content-Type': 'application/JSON' }
 });
-``
+``javascript
 Hierdoor kunnen API-verzoeken eenvoudig worden gedaan met korte en overzichtelijke code:
-``
+``javascript
 backendApi.get("/stations")
     .then(response => console.log(response.data))
     .catch(error => console.error(error));
-``
+``javascript
 
 # Backend
 
