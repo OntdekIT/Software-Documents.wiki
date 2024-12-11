@@ -43,7 +43,12 @@ backend-api.jsx : Het bestand backend-api.jsx configureert een herbruikbare Axio
   * Routes en bijbehorende componenten: elke route wijst naar een specifieke pagina of component, zoals Home, About, of Login.
 
 ## Communicatie met de backend
-
+   * De backend-URL wordt beheerd via een omgevingsbestand (.env). Dit maakt het eenvoudig om te schakelen tussen ontwikkel-, staging- en productieomgevingen.
+Voorbeeld: In het .env-bestand staat de URL van de backend:
+env
+Code kopiëren
+VITE_BACKEND_API_URL=http://localhost:8082/api
+Deze waarde wordt in de frontendcode gebruikt via import.meta.env.VITE_BACKEND_API_URL. Hiermee wordt de basis-URL van de backend ingesteld.
 
 
 # Backend
