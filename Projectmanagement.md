@@ -46,7 +46,7 @@ Het `Status` veld geeft de voortgang van een bepaalde issue aan. De volgende waa
 | Status | Beschrijving |
 |---|---|
 | Todo | Hieraan is nog niet begonnen |
-| Blocked | Er kan niet aan dit issue gewerkt (doordat deze bijvoorbeeld afhankelijk is van een ander issue of stakeholder feedback) (tip: licht de reden ook toe in de beschrijving) |
+| Blocked | Er kan niet aan dit issue gewerkt worden (doordat deze bijvoorbeeld afhankelijk is van een ander issue of stakeholder feedback) (tip: licht de reden ook toe in de beschrijving) |
 | In Progress | Er wordt actief aan dit issue gewerkt |
 | Review | Het issue kan door een ander groepslid gecontroleerd worden (a.d.h.v. de definition of done) |
 | Done | Het issue is afgerond |
@@ -102,6 +102,10 @@ Voor de software zijn er een aantal regels die we aanhouden voor het beslissen w
 
 
 # Best practices
+
+* Probeer grote user stories en/of taken op te splitsen in meerdere kleine issues zodat ze makkelijker te plannen zijn.
+* Voeg de acceptatiecriteria toe aan de beschrijving van een issue, zodat deze makkelijk terug te vinden zijn.
+* Wacht niet te lang met documenteren, aangezien dit makkelijker gaat als je uitgevoerde taken nog recent zijn.
 
 
 # Hulpmiddelen en bronnen
