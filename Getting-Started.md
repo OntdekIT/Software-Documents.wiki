@@ -76,4 +76,4 @@ In dezelfde directory staat echter wel een `secrets.properties.example` bestand.
 
 Locatie: `<root directory>\ClimateChecker\flyway.conf`
 
-Om [databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie) op de commandline uit te kunnen voeren is het `flyway.conf` bestand vereist. In dezelfde directory staat het `example.flyway.conf` bestand dat als basis hiervoor kan dienen. Let hierbij op dat de gegevens in dit bestand moeten matchen met de databaseconfiguratie!
+Om [databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties) op de commandline uit te kunnen voeren is het `flyway.conf` bestand vereist. In dezelfde directory staat het `example.flyway.conf` bestand dat als basis hiervoor kan dienen. Let hierbij op dat de gegevens in dit bestand moeten matchen met de databaseconfiguratie!
