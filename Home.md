@@ -4,8 +4,13 @@ Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliothee
 ### Inhoud
 * Hier komt inhoud
 1. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
-1. Link 2
-
-etc
+2. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
+3. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
+4. [Database-installatie](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
+5. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
+6. [Getting-Started](https://github.com/OntdekIT/Software-Documents/wiki/Getting-Started)
+7. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
+8. [Logboek-keuzes-en-beslissingen](https://github.com/OntdekIT/Software-Documents/wiki/Logboek-keuzes-en-beslissingen)
+9. [Projectmanagement](https://github.com/OntdekIT/Software-Documents/wiki/Projectmanagement)
 
 ### 
