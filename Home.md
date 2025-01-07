@@ -3,7 +3,7 @@ Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliothee
 
 ### Inhoud
 * Hier komt inhoud
-1. Link 1
+1. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
 1. Link 2
 
 etc
