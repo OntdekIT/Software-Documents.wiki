@@ -2,15 +2,16 @@
 Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliotheek Midden-Brabant workshops voor jong en oud die hun talenten kunnen ontdekken op het gebied van wetenschap en techniek. Er is een project opgezet om de temperatuur en luchtkwaliteit te meten. Er worden workshops gegeven voor het maken van een meetstation. Een meetstation verzamelt data en verstuurt die naar 'Meet je Stad'. Deze web applicatie haalt de data weer op van de API van Meet je Stad. De gegevens worden overzichtelijk weergegeven op de home pagina van de MB-Ontdekt applicatie.
 
 ### Inhoud
-
-1. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
-2. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
-3. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
+1. [Projectmanagement](https://github.com/OntdekIT/Software-Documents/wiki/Projectmanagement)
+2. [Logboek-keuzes-en-beslissingen](https://github.com/OntdekIT/Software-Documents/wiki/Logboek-keuzes-en-beslissingen)
+3. [Getting-Started](https://github.com/OntdekIT/Software-Documents/wiki/Getting-Started)
 4. [Database-installatie](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
-5. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
-6. [Getting-Started](https://github.com/OntdekIT/Software-Documents/wiki/Getting-Started)
-7. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
-8. [Logboek-keuzes-en-beslissingen](https://github.com/OntdekIT/Software-Documents/wiki/Logboek-keuzes-en-beslissingen)
-9. [Projectmanagement](https://github.com/OntdekIT/Software-Documents/wiki/Projectmanagement)
+5. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
+6. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
+7. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
+8. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
+9. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
+
+
 
 ### 
