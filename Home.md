@@ -2,7 +2,7 @@
 Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliotheek Midden-Brabant workshops voor jong en oud die hun talenten kunnen ontdekken op het gebied van wetenschap en techniek. Er is een project opgezet om de temperatuur en luchtkwaliteit te meten. Er worden workshops gegeven voor het maken van een meetstation. Een meetstation verzamelt data en verstuurt die naar 'Meet je Stad'. Deze web applicatie haalt de data weer op van de API van Meet je Stad. De gegevens worden overzichtelijk weergegeven op de home pagina van de MB-Ontdekt applicatie.
 
 ### Inhoud
-* Hier komt inhoud
+
 1. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
 2. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
 3. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
