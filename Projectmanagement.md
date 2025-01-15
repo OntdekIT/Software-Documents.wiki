@@ -34,11 +34,6 @@ Alle taken en user stories binnen dit project worden als issues in GitHub gezet,
 Bij user stories is het handig om de user story zelf als naam van de issue te gebruiken. De acceptatiecriteria kunnen dan in de beschrijving toegevoegd worden zodat je deze makkelijk kan bekijken.
 
 
-### Start- en einddatum
-
-Om later een burndown chart te kunnen genereren is het handig om aan te geven wanneer je aan een issue begint en wanneer je er klaar mee bent. Dit kan met de `Started on` en `Completed on` velden. Helaas worden deze velden niet automatisch bijgewerkt, en dien je deze dus aan te passen wanneer je een issue naar `In progress` en `Done` verplaatst.
-
-
 ### Status
 
 Het `Status` veld geeft de voortgang van een bepaalde issue aan. De volgende waardes kunnen hieraan toegekend worden:
