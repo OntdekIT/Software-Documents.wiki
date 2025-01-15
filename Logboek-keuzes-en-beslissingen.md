@@ -43,3 +43,16 @@ Om de overdracht voor iedereen duidelijk en consistent te houden is er in deze r
 
 #### Centraal SCRUM bord
 Om een overzicht te hebben van de uitgevoerde taken in een projectgroep is er gekozen om een centraal SCRUM bord op te zetten binnen de Github omgeving. Hier is voor gekozen zodat het consistent en duidelijk is. Taken die niet afgerond zijn, kunnen makkelijk doorgezet worden naar volgende projectgroepen. Meer informatie lees je over [projectmanagement](https://github.com/OntdekIT/Software-Documents/wiki/Projectmanagement) van het project.
+
+#### Taken s3nj24
+Het plan was om nieuwe functionaliteit te implementeren. Dit gaat over:
+* Administratieve gedeelte
+* Notificaties
+
+Uiteindelijk is er in overleg besloten om niet te focussen op nieuwe functionaliteit, maar op het verbeteren van de huidige code. Er zijn 2 features gerefactored: users ( + authenticatie) en workshops. De volgende features die nodig bijgewerkt moeten worden in de backend en prioriteit hebben zijn:
+* Station
+* Neighbourhood
+* Meetjestad (Externe API)
+* Measurement
+
+Daarnaast is er afgesproken om te focussen op integratie- en E2E testen die geautomatiseerd zijn in de CI/CD om het ontwikkelproces en de code te verbeteren op kwaliteit.
