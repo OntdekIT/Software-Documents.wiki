@@ -11,3 +11,9 @@
 * Vul bij installatie de opgegeven gebruikersnaam en wachtwoord in 
 
 ![afbeelding](https://github.com/user-attachments/assets/43c358e2-c6ed-4f98-b25e-6b35d0a14f81)
+
+### Dump gebruiken
+In de backend zit er een dump in climatechecker/res: __dump-ontdekstation013-202506121529.sql__. Deze heb je nodig om in DBeaver de database te restoren. 1. Je klikt met rechtermuisknop op de ontdekstation013 database en hovert vervolgens over tools. 
+1. Daar druk je op restore database. 
+1. Bij input selecteer je de juiste dump en druk je op start.
+1. Hiermee heb je de juiste inhoud voor de database. Wat je kan checken door zelf de data te bekijken.
