@@ -12,6 +12,7 @@ Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliothee
 8. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
 9. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
 10. [Code-Kwaliteit](https://github.com/OntdekIT/Software-Documents/wiki/Code-Kwaliteit)
+11. [Measurements-Lokaal-Opslaan](https://github.com/OntdekIT/Software-Documents/wiki/Measurements-Lokaal-Opslaan)
 
 
 
