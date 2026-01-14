@@ -143,6 +143,8 @@ Als een volgende groep deze POC wil afmaken, zouden de volgende stappen nodig zi
 4. Gecoördineerde semver tagging voor beide repositories
 5. Gelijktijdige push van beide Docker images naar GHCR
 
+<img width="1092" height="885" alt="image" src="https://github.com/user-attachments/assets/06bc81fb-7ab0-40bb-9385-0928e7e01ab4" />
+
 ---
 
 ## Belangrijk voor volgende groepen
@@ -214,4 +216,5 @@ Maak de volgende branches aan in **beide** repositories (Frontend en Backend):
 4. Maak een Pull Request naar de juiste branch
 5. Na goedkeuring en merge, trigger handmatig de publish workflow voor productie releases
 6. Stakeholder kan de applicatie testen in de [Demo-omgeving](https://github.com/OntdekIT/Software-Documents/wiki/Demo%E2%80%90omgeving) en feedback geven over het product.
+
 
