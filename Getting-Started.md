@@ -23,6 +23,7 @@ Ontdekstation organiseert samen met Bibliotheek Midden-Brabant workshops voor jo
 1. **Java JDK:** Download [Java JDK 21](https://www.oracle.com/java/technologies/downloads/#java21?er=221886)
 1. **Node.js:** Download [Node.js](https://nodejs.org/en)
 1. **Docker:** Download [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+1. **Intelij IDEA:** Download [Intelij IDEA](https://www.jetbrains.com/idea/) Dit is de aangeraden IDE voor dit project je kunt gratis een licentie verkrijgen via het [studentplein](https://portal.fontysict.nl/Studentenplein/Shared%20Documents/JetBrainsResharperUltimate.pdf)
 
 
 ### Clone backend en frontend
@@ -48,7 +49,7 @@ Je kunt ook de link kopiëren en in de git-client de optie 'clone repository' ki
 
 ### Database installatie
 
-Volg de stappen op deze [pagina](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie)
+De database wordt automatisch geïlleeerd zodra je de applicatie draait in docker. 
 
 
 ### Dependencies configureren
@@ -63,14 +64,15 @@ Frontend: `npm install`
 Voordat de backend kan draaien moeten er een aantal dingen geconfigureerd worden:
 
 
-#### secrets.properties
+#### .env
 
-Locatie: `<root directory>\ClimateChecker\src\main\resources\secrets.properties`
+Locatie: `<root directory>\ClimateChecker\src\main\resources\.env.example`
 
-In het `secrets.properties` bestand dienen de databaseconfiguratie en SMTP server configratie te staan. Het daadwerkelijke bestand is opgenomen in de `.gitignore` om gevoelige gegevens niet bloot te stellen, dus deze zal bij het clonen van het project ontbreken.
+In het `.env` bestand dienen de databaseconfiguratie en SMTP server configratie te staan. Het daadwerkelijke bestand is opgenomen in de `.gitignore` om gevoelige gegevens niet bloot te stellen, dus deze zal bij het clonen van het project ontbreken.
 
-In dezelfde directory staat echter wel een `secrets.properties.example` bestand. Dit bestand kan als basis voor het `secrets.properties` bestand dienen door deze te kopiëren en te hernoemen. Bij een overdracht zal de daadwerkelijke content doorgegeven worden.
+In dezelfde directory staat echter wel een `.env.example` bestand. Dit bestand kan als basis voor het `.env` bestand dienen door deze te kopiëren en te hernoemen. Bij een overdracht zal de daadwerkelijke content doorgegeven worden. Je zult in dit project twee `.env` bestanden moeten maken. 1 Voor een development omgeving genaamd `.env.development` en 1 voor de productieomgeving `.env.production`. Je moet in je run configuration een envirronment variable file aangeven, zorg dat je de juiste .env aan de juiste run config koppelt. Development voor de run in debug en production voor de docker compose. 
 
+BELANGRIJK SPRING_DATASOURCE_USERNAME=root. Een andere gebruikersnaam werkt in dit geval niet.
 
 #### flyway.conf (optioneel)
 
