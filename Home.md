@@ -9,10 +9,11 @@ Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliothee
 5. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
 6. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
 7. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
-8. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
-9. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
-10. [Code-Kwaliteit](https://github.com/OntdekIT/Software-Documents/wiki/Code-Kwaliteit)
-11. [Measurements-Lokaal-Opslaan](https://github.com/OntdekIT/Software-Documents/wiki/Measurements-Lokaal-Opslaan)
+8. [Demo-omgeving](https://github.com/OntdekIT/Software-Documents/wiki/Demo%E2%80%90omgeving)
+9. [Databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)
+10. [Git-branching-strategie-&-richtlijnen](https://github.com/OntdekIT/Software-Documents/wiki/Git-branching-strategie-&-richtlijnen)
+11. [Code-Kwaliteit](https://github.com/OntdekIT/Software-Documents/wiki/Code-Kwaliteit)
+12. [Measurements-Lokaal-Opslaan](https://github.com/OntdekIT/Software-Documents/wiki/Measurements-Lokaal-Opslaan)
 
 
 
