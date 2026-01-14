@@ -213,4 +213,5 @@ Maak de volgende branches aan in **beide** repositories (Frontend en Backend):
 3. Push je wijzigingen naar GitHub
 4. Maak een Pull Request naar de juiste branch
 5. Na goedkeuring en merge, trigger handmatig de publish workflow voor productie releases
+6. Stakeholder kan de applicatie testen in de [Demo-omgeving](https://github.com/OntdekIT/Software-Documents/wiki/Demo%E2%80%90omgeving) en feedback geven over het product.
 
