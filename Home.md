@@ -5,7 +5,7 @@ Welkom bij de wiki van Ontdek IT. Ontdekstation organiseert samen met Bibliothee
 1. [Projectmanagement](https://github.com/OntdekIT/Software-Documents/wiki/Projectmanagement)
 2. [Logboek-keuzes-en-beslissingen](https://github.com/OntdekIT/Software-Documents/wiki/Logboek-keuzes-en-beslissingen)
 3. [Getting-Started](https://github.com/OntdekIT/Software-Documents/wiki/Getting-Started)
-4. [Database-installatie (Deprecated)](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie-(Deprecated)
+4. [Database-installatie (Deprecated)](https://github.com/OntdekIT/Software-Documents/wiki/Database-installatie-(Deprecated))
 5. [Architecture](https://github.com/OntdekIT/Software-Documents/wiki/Architecture)
 6. [Code-conventies](https://github.com/OntdekIT/Software-Documents/wiki/Code-conventies)
 7. [CI-CD Pipeline](https://github.com/OntdekIT/Software-Documents/wiki/CI-CD-pipeline)
