@@ -22,7 +22,7 @@ Om de data in een (toekomstige) productieomgeving te beschermen en om de structu
 
 In dit project wordt er gebruikgemaakt van Flyway om databasemigraties te beheren. Hiervoor is gekozen omdat de tool open source is, goede integratie biedt met Spring Boot en omdat de gratis versie de mogelijkheid biedt om 'undo' migraties te maken.
 
-# Configuratie
+# (**OUD**) Configuratie
 
 ## Database
 
@@ -52,7 +52,7 @@ In `application.properties` staan instellingen voor Hibernate, het ORM dat in de
 Enkel `validate` en `none` zijn veilige opties om aan deze setting toe te kennen. Andere opties kunnen de databasestructuur aanpassen en daardoor dus schade aanrichten!
 
 
-# Migratie scripts
+# (**OUD**) Migratie scripts
 
 Wijzigingen aan de databasestructuur dienen in migratie scripts gezet te worden zodat ze uitgevoerd kunnen worden. Alle bestaande scripts staan in `<project root>/src/main/resources/db/migration`. Nieuwe scripts moeten hier ook bijgezet worden zodat de tool ze kan vinden.
 
@@ -66,7 +66,7 @@ ALTER TABLE ontdekstation013.`user` MODIFY COLUMN `role` TINYINT DEFAULT 0 NOT N
 ```
 
 
-# Migraties uitvoeren
+# (**OUD**) Migraties uitvoeren
 
 Migraties worden standaard uitgevoerd bij het starten van de backend API. Ook kun je ze handmatig uitvoeren met de Maven CLI.
 
@@ -75,13 +75,13 @@ Het commando `$ mvn clean flyway:migrate` kan uitgevoerd worden om migraties uit
 Het commando `$ mvn flyway:info` kan uitgevoerd worden om te controleren welke migraties uitgevoerd zijn.
 
 
-# Best practices
+# (**OUD**) Best practices
 
 * Maak voordat je een nieuwe migratie maakt en uitvoert een database dump, zodat je hiernaartoe terug kan restoren op het moment dat je migratie script fouten bevat.
 * Voer gemaakte databasemigraties eerst lokaal uit voordat je ze toepast in een productieomgeving.
 * Geef migratie scripts een duidelijke naam, zodat je weet welke wijzigingen in welk script toegepast zijn.
 
 
-# Hulpmiddelen en bronnen
+# (**OUD**) Hulpmiddelen en bronnen
 
 * https://www.baeldung.com/database-migrations-with-flyway
