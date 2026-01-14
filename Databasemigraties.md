@@ -1,4 +1,22 @@
-# Introductie
+# Toevoeging Najaar 2025
+**Ik ga hier de vernieuwde kijk naar database migraties neerzetten die wij in het Najaar van 2025 hebben gemaakt. Ik laat het werk van de vorige groepjes wel staan maar het kan dus zijn dat niet alles meer actueel is!**
+
+## Migraties inladen in de database
+Wanneer de applicatie voor de eerste keer runt wordt er in de database een migratie ingeladen die deze volledig voor jullie zal inrichten met de benodigde tabellen en gegevens. Dit opzetten gebeurt automatisch en hierdoor hebben jullie allemaal een eigen database draaien op jullie eigen laptop en kunnen jullie elkaar hier niet mee in de weg zitten als er bij iemand iets mis gaat.
+![Database Diagram](https://github.com/OntdekIT/Software-Documents/blob/40cba53a2dc2cb6afcc55c525b1e780a1e43057d/s3nj25/Database%20Diagram.png)
+Hier is een diagram voor hoe de database er nu uitziet.
+
+## Advies voor nieuwe databases
+Wij raden aan om samen met Will twee nieuwe databases op te zetten. De huidige database is ergens in de voorgaande semester ingericht en hij slaat eigenlijk nergens op.
+Wij raden aan om 2 databases te gaan gebruiken. Eentje voor alle meet en regio data, en eentje met alle data van de users. Hierdoor maak je een seperation of concerns. 
+
+## Nieuwe plan voor het ophalen van de meetgegevens
+![Proces voorstel ophalen meetgegevens](https://github.com/OntdekIT/Software-Documents/blob/40cba53a2dc2cb6afcc55c525b1e780a1e43057d/s3nj25/OphalenMeetgegevensDiagram.png) 
+
+
+
+
+# (**OUD**) Introductie
 
 Om de data in een (toekomstige) productieomgeving te beschermen en om de structuur van de database tussen alle verschillende omgevingen gelijk te houden wordt er in de backend gewerkt met databasemigraties. Dit principe werkt met SQL scripts in oplopende versies waarin databasewijzigingen (zoals het toevoegen van een nieuwe tabel of het hernoemen van een kolom) weggezet worden. Ook wordt er in een databasetabel bijgehouden welke versie actueel is. Tijdens het starten van de applicatie wordt er gekeken wat de laatste versie is, en worden de laatst toegevoegde SQL scripts uitgevoerd om de database actueel te houden.
 
