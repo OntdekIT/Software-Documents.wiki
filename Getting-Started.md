@@ -5,12 +5,7 @@ Om je op weg te helpen met het opzetten van het project staan hier de stappen be
 
 ## Inhoudsopgave
 
-1. Over het project
-1. Vereisten software
-1. Clone backend en frontend
-1. Installatie database
-1. Dependencies configureren
-
+[toc]
 
 ## Over het project
 
