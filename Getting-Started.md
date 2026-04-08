@@ -5,7 +5,7 @@ Om je op weg te helpen met het opzetten van het project staan hier de stappen be
 
 ## Inhoudsopgave
 
-[toc]
+[[_TOC_]]
 
 ## Over het project
 
