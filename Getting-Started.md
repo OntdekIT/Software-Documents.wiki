@@ -243,4 +243,4 @@ In de projectroot van de backend staat ook `setup_backend.bat`, een menugestuurd
 
 **Locatie:** `Software-BackEnd/ClimateChecker/flyway.conf`
 
-Om [[databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties)](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties) op de commandline uit te kunnen voeren is het `flyway.conf` bestand vereist. In dezelfde directory staat `example.flyway.conf` dat als basis kan dienen. Let erop dat de gegevens in dit bestand moeten overeenkomen met je databaseconfiguratie.
+Om [databasemigraties](https://github.com/OntdekIT/Software-Documents/wiki/Databasemigraties) op de commandline uit te kunnen voeren is het `flyway.conf` bestand vereist. In dezelfde directory staat `example.flyway.conf` dat als basis kan dienen. Let erop dat de gegevens in dit bestand moeten overeenkomen met je databaseconfiguratie.
