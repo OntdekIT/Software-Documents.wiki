@@ -15,17 +15,17 @@ Het project bestaat uit twee repositories:
 | Repository | Inhoud |
 |---|---|
 | [Software-BackEnd](https://github.com/OntdekIT/Software-BackEnd) | Spring Boot API (Java 21), map `ClimateChecker` |
-| [[Software-FrontEnd(https://github.com/OntdekIT/Software-FrontEnd)]] | React + Vite |
+| [Software-FrontEnd](https://github.com/OntdekIT/Software-FrontEnd) | React + Vite |
 
 Het `docker-compose.yml` staat in de **backend**, in de map `ClimateChecker`, en start beide projecten plus een database.
 
 ## Vereisten software
 
 1. **Git:** Download een Git client (bijvoorbeeld GitKraken, GitHub Desktop)
-2. **Java JDK:** Download [Java JDK 21(https://www.oracle.com/java/technologies/downloads/#java21?er=221886)]
-3. **Node.js:** Download [Node.js(https://nodejs.org/en)]
-4. **Docker:** Download [[Docker Desktop](https://www.docker.com/products/docker-desktop/)]
-5. **IntelliJ IDEA:** Download [IntelliJ IDEA](https://www.jetbrains.com/idea/). Dit is de aangeraden IDE voor dit project; je kunt gratis een licentie verkrijgen via het [[studentenplein](https://portal.fontysict.nl/Studentenplein/Shared%20Documents/JetBrainsResharperUltimate.pdf)](https://portal.fontysict.nl/Studentenplein/Shared%20Documents/JetBrainsResharperUltimate.pdf)
+2. **Java JDK:** Download [Java JDK 21](https://www.oracle.com/java/technologies/downloads/#java21?er=221886)
+3. **Node.js:** Download [Node.js](https://nodejs.org/en)
+4. **Docker:** Download [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+5. **IntelliJ IDEA:** Download [IntelliJ IDEA](https://www.jetbrains.com/idea/). Dit is de aangeraden IDE voor dit project; je kunt gratis een licentie verkrijgen via het [studentenplein](https://portal.fontysict.nl/Studentenplein/Shared%20Documents/JetBrainsResharperUltimate.pdf)
 
 Java en Node heb je alleen nodig als je buiten Docker om wilt ontwikkelen of debuggen. Wil je de applicatie alleen draaien, dan is Docker Desktop genoeg.
 
