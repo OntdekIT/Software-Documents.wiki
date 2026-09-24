@@ -14,7 +14,7 @@ Het project bestaat uit twee repositories:
 
 | Repository | Inhoud |
 |---|---|
-| [[Software-BackEnd(https://github.com/OntdekIT/Software-BackEnd)]] | Spring Boot API (Java 21), map `ClimateChecker` |
+| [Software-BackEnd](https://github.com/OntdekIT/Software-BackEnd) | Spring Boot API (Java 21), map `ClimateChecker` |
 | [[Software-FrontEnd(https://github.com/OntdekIT/Software-FrontEnd)]] | React + Vite |
 
 Het `docker-compose.yml` staat in de **backend**, in de map `ClimateChecker`, en start beide projecten plus een database.
